@@ -7,3 +7,11 @@ A single-file canvas drawing toy with trail/spray/ribbon brushes, kaleidoscope s
 ## Running locally
 
 Open `index.html` directly in a browser. No build step or dependencies.
+
+## Tests
+
+The symmetry rotation math lives in `logic.js` (shared by the browser and Node) so it can be unit tested. Run with Node's built-in test runner — no npm install needed:
+
+```bash
+node --test
+```
